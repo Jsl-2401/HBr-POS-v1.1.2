@@ -1,0 +1,72 @@
+﻿[
+  {
+    "active": true,
+    "fullName": "Chủ quán",
+    "id": "acc-1",
+    "passHash": "hb_123456_79067453",
+    "password": "123456",
+    "role": "admin",
+    "username": "admin"
+  },
+  {
+    "active": true,
+    "fullName": "Thu ngân",
+    "id": "acc-2",
+    "passHash": "hb_123456_79067453",
+    "password": "123456",
+    "role": "cashier",
+    "username": "thungan"
+  },
+  {
+    "active": true,
+    "fullName": "Barista",
+    "id": "acc-3",
+    "passHash": "hb_123456_79067453",
+    "password": "123456",
+    "role": "barista",
+    "username": "barista"
+  },
+  {
+    "active": true,
+    "fullName": "Test User",
+    "id": "acc-test",
+    "passHash": "hb_123456_79067453",
+    "password": "123456",
+    "role": "cashier",
+    "username": "testuser"
+  },
+  {
+    "active": true,
+    "createdAt": "2026-12-07T13:15:05.919Z",
+    "firebaseUid": "Ocwk5I2o1tQUNgOHG827xZdWpVk1",
+    "fullName": "Henry Test Firebase",
+    "id": "acc-1796649305919",
+    "passHash": "hb_6_9995b6aa",
+    "password": "123456",
+    "role": "admin",
+    "username": "henrytest01"
+  },
+  {
+    "active": true,
+    "createdAt": "2026-12-07T13:18:13.642Z",
+    "firebaseUid": "",
+    "fullName": "Võ Tá Trí Dũng",
+    "id": "acc-1796649493642",
+    "passHash": "hb_8_b36e01fb",
+    "password": "Jsl@2401",
+    "role": "admin",
+    "username": "dngvo2401"
+  },
+  {
+    "id": "acc-1796650608884",
+    "username": "henrytest02",
+    "password": "123456",
+    "fullName": "Henry Upgrade Test",
+    "role": "admin",
+    "passHash": "hb_6_9995b6aa",
+    "firebaseUid": "iqzG7WlgVIa2fm5bfburL3WejPV2",
+    "acceptedTermsAt": "2026-12-07T13:36:48.885Z",
+    "createdAt": "2026-12-07T13:36:48.885Z",
+    "active": true
+  }
+]
